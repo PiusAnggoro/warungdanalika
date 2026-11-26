@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "title": "Sepatu Keren",
+    "description": "Sepatu nyaman untuk jalan-jalan.",
+    "price": 250000,
+    "imageUrl": "https://images.unsplash.com/photo-1608666634759-4376010f863d?q=60&w=800"
+  },
+  {
+    "id": "p2",
+    "title": "Kaos Polos",
+    "description": "Bahan katun adem 100%.",
+    "price": 75000,
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=60&w=800"
+  },
+  {
+    "id": "p3",
+    "title": "Tas Ransel",
+    "description": "Kapasitas besar dan tahan air.",
+    "price": 180000,
+    "imageUrl": "https://images.unsplash.com/photo-1546938576-6e6a64f317cc?q=60&w=800"
+  }
+]
