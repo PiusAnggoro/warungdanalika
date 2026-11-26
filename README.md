@@ -1,17 +1,31 @@
-# warungdanalika
+# Warung Danalika
 
-A new Flutter project.
+Aplikasi e-commerce sederhana yang dikembangkan sebagai materi demo untuk mata kuliah **Framework Mobile**, Program Studi Informatika.
 
-## Getting Started
+## 📱 Target Platform
+- **Utama:** Android
+- **Lainnya:** iOS, Web
 
-This project is a starting point for a Flutter application.
+## 🛠️ Teknologi yang Digunakan
+- **Framework:** [Flutter](https://flutter.dev/)
+- **Bahasa Pemrograman:** [Dart](https://dart.dev/)
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Tahapan Demo Materi
+- **Tahap 1:** Mendemokan penggunaan dasar *Widget*, *State Management*, dan Navigasi antar halaman.
+- **Tahap 2:** Mendemokan penggunaan *ListView* / *GridView* dengan pemuatan data secara asinkron dari file format **JSON** lokal perangkat (`assets/products.json`).
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🏃 Memulai (Getting Started)
+
+Untuk menjalankan proyek ini secara lokal:
+
+1. Pastikan Flutter SDK sudah terinstal di perangkat Anda.
+2. Dapatkan semua dependensi proyek:
+   ```bash
+   flutter pub get
+   ```
+3. Jalankan aplikasi pada emulator atau perangkat yang terhubung:
+   ```bash
+   flutter run
+   ```

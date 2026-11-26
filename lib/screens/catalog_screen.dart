@@ -10,10 +10,9 @@ class CatalogScreen extends StatelessWidget {
 
   // Fungsi untuk membaca dan mengonversi file JSON ke List<Product>
   Future<List<Product>> loadProductsFromAssets() async {
+
     // Membaca string isi file JSON dari assets
     final String jsonString = await rootBundle.loadString('assets/products.json');
-    // Jika diletakkan di folder android app:
-    // final String jsonString = await rootBundle.loadString('android/app/src/main/assets/products.json');
 
     // Decode string JSON menjadi List dynamic
     final List<dynamic> jsonList = jsonDecode(jsonString);
@@ -64,8 +63,8 @@ class CatalogScreen extends StatelessWidget {
             padding: const EdgeInsets.all(12),
             itemCount: products.length,
             gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-              crossAxisCount: 1,
-              childAspectRatio: 4 / 3,
+              crossAxisCount: 2,
+              childAspectRatio: 3 / 4,
               crossAxisSpacing: 10,
               mainAxisSpacing: 10,
             ),
